@@ -1,3 +1,3 @@
 Welcome to the Amiga-Keyboard wiki!
 
-See [[yEd Tips]] on how to use yEd on these Amiga keyboard mappings.
+See [[Select Elements]] on how to use yEd to highlight connected nodes.
