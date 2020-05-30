@@ -11,6 +11,7 @@ Click on the **Nodes** tab
 Set the following settings:
 
 **Select** = Neighbours of Selected Nodes
+
 **Maximal Path Distance** = 100
 
 Click on **Dock** button - this should dock the **Select Elements* window for quick access.
