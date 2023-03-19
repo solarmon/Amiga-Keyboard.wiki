@@ -1,1 +1,1 @@
-See the [Wiki](https://sites.google.com/one-n.co.uk/amiga-guides/amiga-keyboard-membrane-mapping-wiki) for information on how to best use yEd on these GraphML keyboard mappings.
+See the [Wiki](https://sites.google.com/one-n.co.uk/amiga-guides/amiga-keyboard) for information on how to best use yEd on these GraphML keyboard mappings.
